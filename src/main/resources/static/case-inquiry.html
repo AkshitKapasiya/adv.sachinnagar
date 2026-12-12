@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Inquiry | Advocate Pro</title>
+<meta name="description" content="Send details of your legal matter for review by an advocate.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="inquiry" data-title-key="inq.title">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-banner">
+  <div class="banner-bg" data-parallax="0.25" style="background-image:url('assets/img/books-3.jpg')"></div>
+  <div class="container">
+    <span class="eyebrow" data-i18n="brand.tag"></span>
+    <h1 data-i18n="inq.title"></h1>
+    <ol class="breadcrumb"><li><a href="index.html" data-i18n="common.home"></a></li><li aria-current="page" data-i18n="inq.title"></li></ol>
+  </div>
+</section>
+<section class="section"><div class="container detail-layout">
+  <form class="form-card" id="inqForm" data-reveal="up">
+    <h2 data-i18n="inq.formTitle"></h2>
+    <p class="muted" data-i18n="inq.lead"></p>
+    <div class="form-alert" aria-live="polite"></div>
+    <div class="form-grid">
+      <div class="field"><label for="iName"><span data-i18n="f.name"></span> <span class="req">*</span></label><input id="iName" name="fullName" required maxlength="120" autocomplete="name"></div>
+      <div class="field"><label for="iEmail"><span data-i18n="f.email"></span> <span class="req">*</span></label><input id="iEmail" name="email" type="email" required maxlength="160" autocomplete="email"></div>
+      <div class="field"><label for="iPhone"><span data-i18n="f.phone"></span> <span class="req">*</span></label><input id="iPhone" name="phone" type="tel" required data-phone maxlength="20" autocomplete="tel"></div>
+      <div class="field"><label for="iCity" data-i18n="f.city"></label><input id="iCity" name="city" maxlength="80" autocomplete="address-level2"></div>
+      <div class="field"><label for="iType"><span data-i18n="f.caseType"></span> <span class="req">*</span></label><select id="iType" name="caseType" required></select></div>
+      <div class="field"><label for="iUrg" data-i18n="f.urgency"></label><select id="iUrg" name="urgency">
+        <option value="General" data-i18n="f.urgLow"></option><option value="Within weeks" data-i18n="f.urgMed"></option><option value="Urgent" data-i18n="f.urgHigh"></option></select></div>
+      <div class="field full"><label for="iOpp" data-i18n="f.opposing"></label><input id="iOpp" name="opposingParty" maxlength="160"></div>
+      <div class="field full"><label for="iDetails"><span data-i18n="f.details"></span> <span class="req">*</span></label><textarea id="iDetails" name="details" required minlength="20" maxlength="5000" data-i18n-placeholder="f.detailsPh"></textarea></div>
+      <label class="checkbox full"><input type="checkbox" name="consent" required data-skip><span data-i18n="f.consent"></span></label>
+      <div class="full"><button class="btn btn-gold btn-block" type="submit" data-i18n="inq.submit"></button></div>
+    </div>
+  </form>
+  <aside class="sidebar">
+    <div class="side-card"><h3 data-i18n="inq.sideTitle"></h3><ul class="check-list" style="margin:0"><li data-i18n="inq.s1"></li><li data-i18n="inq.s2"></li><li data-i18n="inq.s3"></li></ul></div>
+    <div class="side-card">
+<ul class="info-list">
+  <li><div class="icon-badge"><i data-icon="pin" style="display:contents"></i></div><div><strong data-i18n="loc.address"></strong><span data-setting="address"></span></div></li>
+  <li><div class="icon-badge"><i data-icon="phone" style="display:contents"></i></div><div><strong data-i18n="loc.phone"></strong><a data-setting="phone" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="mail" style="display:contents"></i></div><div><strong data-i18n="loc.email"></strong><a data-setting="email" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="clock" style="display:contents"></i></div><div><strong data-i18n="loc.hours"></strong><span data-setting="hours"></span></div></li>
+</ul></div>
+  </aside>
+</div></section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

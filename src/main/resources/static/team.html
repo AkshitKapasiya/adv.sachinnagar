@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Team | Advocate Pro</title>
+<meta name="description" content="Meet the Advocate Pro legal team.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="team" data-title-key="nav.team">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-banner">
+  <div class="banner-bg" data-parallax="0.25" style="background-image:url('assets/img/office-2.jpg')"></div>
+  <div class="container">
+    <span class="eyebrow" data-i18n="brand.tag"></span>
+    <h1 data-i18n="nav.team"></h1>
+    <ol class="breadcrumb"><li><a href="index.html" data-i18n="common.home"></a></li><li aria-current="page" data-i18n="nav.team"></li></ol>
+  </div>
+</section>
+<section class="section"><div class="container">
+  
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="team.eyebrow"></span>
+  <h2 class="section-title" data-i18n="team.title"></h2>
+  <p class="section-lead" data-i18n="team.lead"></p>
+  <div class="gold-rule"></div>
+</div>
+  <div class="filter-bar" style="justify-content:center">
+    <div class="field search-box"><label class="sr-only" for="teamSearch" data-i18n="common.search"></label><i data-icon="search" style="display:contents"></i><input id="teamSearch" type="search" data-i18n-placeholder="team.searchPh"></div>
+  </div>
+  <div class="grid grid-4" id="teamGrid"></div>
+</div></section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band" data-reveal="zoom">
+      <div class="cta-inner">
+        <div><h2 data-i18n="cta.title"></h2><p class="muted" data-i18n="cta.lead"></p></div>
+        <div class="hero-ctas"><a class="btn btn-gold" href="appointment.html" data-i18n="hero.cta1"></a><a class="btn btn-outline" href="case-inquiry.html" data-i18n="cta.btn2"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advocates & Legal Consultants | Advocate Pro</title>
+<meta name="description" content="Advocate Pro - criminal, civil, family, divorce, property and corporate legal services. Book a consultation online.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="home" data-title-key="nav.home">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media">
+    <img src="assets/img/courtroom-1.jpg" alt="" width="1600" height="1200" fetchpriority="high">
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/courtroom-1.jpg" aria-hidden="true">
+      <source src="assets/video/hero-gavel.mp4" type="video/mp4">
+    </video>
+  </div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+      <h1><span class="line"><span data-i18n="hero.l1"></span></span><span class="line"><span class="text-gold" data-i18n="hero.l2"></span></span></h1>
+      <p class="lead" data-i18n="hero.lead"></p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="appointment.html"><span data-i18n="hero.cta1"></span> <i data-icon="arrow" style="display:contents"></i></a>
+        <a class="btn btn-outline" href="practice-areas.html" data-i18n="hero.cta2"></a>
+      </div>
+      <div class="hero-badges">
+        <span><i data-icon="lock" style="display:contents"></i><span data-i18n="hero.b1"></span></span>
+        <span><i data-icon="globe" style="display:contents"></i><span data-i18n="hero.b2"></span></span>
+        <span><i data-icon="clock" style="display:contents"></i><span data-i18n="hero.b3"></span></span>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="video-toggle"></button>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<section class="section bg-animated">
+  <div class="container"><div class="intro-card" id="introCard"><div class="skeleton"></div><div class="skeleton"></div></div></div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="collage" data-reveal="left">
+      <div class="frame"><img src="assets/img/courtroom-2.jpg" alt="Courtroom interior" loading="lazy" width="1600" height="1067"></div>
+      <div class="frame frame-gold"><img src="assets/img/books-2.jpg" alt="Law books on a shelf" loading="lazy" width="1600" height="1067"></div>
+      <div class="exp-badge"><strong data-i18n="about.badgeT"></strong><span data-i18n="about.badgeS"></span></div>
+    </div>
+    <div data-reveal="right">
+      <span class="eyebrow" data-i18n="about.eyebrow"></span>
+      <h2 class="section-title" data-i18n="about.title"></h2>
+      <p data-i18n="about.p1"></p>
+      <ul class="check-list"><li data-i18n="about.c1"></li><li data-i18n="about.c2"></li><li data-i18n="about.c3"></li><li data-i18n="about.c4"></li></ul>
+      <a class="btn btn-gold" href="about.html" data-i18n="common.learnMore"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-navy bg-pattern">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="pa.eyebrow"></span>
+  <h2 class="section-title" data-i18n="pa.title"></h2>
+  <p class="section-lead" data-i18n="pa.lead"></p>
+  <div class="gold-rule"></div>
+</div><div class="grid grid-3" id="practiceGrid"></div></div>
+</section>
+
+<section class="section">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="why.eyebrow"></span>
+  <h2 class="section-title" data-i18n="why.title"></h2>
+  
+  <div class="gold-rule"></div>
+</div><div class="grid grid-3"><article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="user" style="display:contents"></i></div><h3 data-i18n="why.1t"></h3><p data-i18n="why.1d"></p></article>
+<article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="doc" style="display:contents"></i></div><h3 data-i18n="why.2t"></h3><p data-i18n="why.2d"></p></article>
+<article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="book" style="display:contents"></i></div><h3 data-i18n="why.3t"></h3><p data-i18n="why.3d"></p></article>
+<article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="bell" style="display:contents"></i></div><h3 data-i18n="why.4t"></h3><p data-i18n="why.4d"></p></article>
+<article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="lock" style="display:contents"></i></div><h3 data-i18n="why.5t"></h3><p data-i18n="why.5d"></p></article>
+<article class="card" data-reveal="up"><div class="icon-badge"><i data-icon="globe" style="display:contents"></i></div><h3 data-i18n="why.6t"></h3><p data-i18n="why.6d"></p></article></div></div>
+</section>
+
+<section class="section parallax-band">
+  <div class="parallax-bg" data-parallax="0.3" style="background-image:url('assets/img/justice-statue.jpg')"></div>
+  <div class="container">
+<div class="heading-block" data-reveal="up">
+  <span class="eyebrow" data-i18n="svc.eyebrow"></span>
+  <h2 class="section-title" data-i18n="svc.title"></h2>
+  <p class="section-lead" data-i18n="svc.lead"></p>
+  <div class="gold-rule"></div>
+</div><div class="grid grid-2"><div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="chat" style="display:contents"></i></div><div><h3 data-i18n="svc.1t"></h3><p data-i18n="svc.1d"></p></div></div>
+<div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="gavel" style="display:contents"></i></div><div><h3 data-i18n="svc.2t"></h3><p data-i18n="svc.2d"></p></div></div>
+<div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="pen" style="display:contents"></i></div><div><h3 data-i18n="svc.3t"></h3><p data-i18n="svc.3d"></p></div></div>
+<div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="mail" style="display:contents"></i></div><div><h3 data-i18n="svc.4t"></h3><p data-i18n="svc.4d"></p></div></div>
+<div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="handshake" style="display:contents"></i></div><div><h3 data-i18n="svc.5t"></h3><p data-i18n="svc.5d"></p></div></div>
+<div class="service-item" data-reveal="up"><div class="icon-badge"><i data-icon="search2" style="display:contents"></i></div><div><h3 data-i18n="svc.6t"></h3><p data-i18n="svc.6d"></p></div></div></div></div>
+</section>
+
+<section class="section bg-animated">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="team.eyebrow"></span>
+  <h2 class="section-title" data-i18n="team.title"></h2>
+  <p class="section-lead" data-i18n="team.lead"></p>
+  <div class="gold-rule"></div>
+</div>
+    <div class="grid grid-4" id="teamGrid"></div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-outline" href="team.html" data-i18n="common.viewAll"></a></div>
+  </div>
+</section>
+
+<section class="section-sm stats bg-navy">
+  <div class="container"><div class="grid grid-4" id="statsGrid"></div><p class="stats-note" id="statsNote" data-i18n="stats.sample"></p></div>
+</section>
+
+
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band" data-reveal="zoom">
+      <div class="cta-inner">
+        <div><h2 data-i18n="cta.title"></h2><p class="muted" data-i18n="cta.lead"></p></div>
+        <div class="hero-ctas"><a class="btn btn-gold" href="appointment.html" data-i18n="hero.cta1"></a><a class="btn btn-outline" href="case-inquiry.html" data-i18n="cta.btn2"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="blog.eyebrow"></span>
+  <h2 class="section-title" data-i18n="blog.title"></h2>
+  <p class="section-lead" data-i18n="blog.lead"></p>
+  <div class="gold-rule"></div>
+</div>
+    <div class="grid grid-3" id="postGrid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+    <div class="center" style="margin-top:40px"><a class="btn btn-outline" href="blog.html" data-i18n="common.viewAll"></a></div>
+  </div>
+</section>
+
+<section class="section bg-navy bg-pattern">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="tst.eyebrow"></span>
+  <h2 class="section-title" data-i18n="tst.title"></h2>
+  
+  <div class="gold-rule"></div>
+</div>
+    <p class="sample-banner" data-i18n="tst.sample"></p>
+    <div class="grid grid-3">
+      <article class="card testimonial" data-reveal="up"><span class="sample-tag" data-i18n="common.sample"></span><div class="quote-icon"><i data-icon="quote" style="display:contents"></i></div><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="tst.1"></blockquote><div class="t-author"><strong data-i18n="tst.1a"></strong><span data-i18n="tst.1r"></span></div></article>
+<article class="card testimonial" data-reveal="up"><span class="sample-tag" data-i18n="common.sample"></span><div class="quote-icon"><i data-icon="quote" style="display:contents"></i></div><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="tst.2"></blockquote><div class="t-author"><strong data-i18n="tst.2a"></strong><span data-i18n="tst.2r"></span></div></article>
+<article class="card testimonial" data-reveal="up"><span class="sample-tag" data-i18n="common.sample"></span><div class="quote-icon"><i data-icon="quote" style="display:contents"></i></div><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="tst.3"></blockquote><div class="t-author"><strong data-i18n="tst.3a"></strong><span data-i18n="tst.3r"></span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+<div class="heading-block center" data-reveal="up">
+  <span class="eyebrow" data-i18n="loc.eyebrow"></span>
+  <h2 class="section-title" data-i18n="loc.title"></h2>
+  
+  <div class="gold-rule"></div>
+</div>
+    <div class="split" style="align-items:stretch">
+      <div class="map-frame" id="mapFrame" data-reveal="left"></div>
+      <div data-reveal="right">
+<ul class="info-list">
+  <li><div class="icon-badge"><i data-icon="pin" style="display:contents"></i></div><div><strong data-i18n="loc.address"></strong><span data-setting="address"></span></div></li>
+  <li><div class="icon-badge"><i data-icon="phone" style="display:contents"></i></div><div><strong data-i18n="loc.phone"></strong><a data-setting="phone" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="mail" style="display:contents"></i></div><div><strong data-i18n="loc.email"></strong><a data-setting="email" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="clock" style="display:contents"></i></div><div><strong data-i18n="loc.hours"></strong><span data-setting="hours"></span></div></li>
+</ul><a class="btn btn-outline" style="margin-top:28px" data-directions target="_blank" rel="noopener" href="#" data-i18n="loc.directions"></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-animated">
+  <div class="container split">
+    <div data-reveal="left">
+      <span class="eyebrow" data-i18n="contact.eyebrow"></span>
+      <h2 class="section-title" data-i18n="contact.title"></h2>
+      <p class="muted" data-i18n="contact.lead"></p>
+      <div class="frame frame-gold" style="aspect-ratio:16/10;margin-top:30px"><img src="assets/img/consult-2.jpg" alt="Client consultation" loading="lazy" width="1600" height="900"></div>
+    </div>
+    
+<form class="form-card" id="contactForm" data-reveal="up">
+  <div class="form-alert" aria-live="polite"></div>
+  <div class="form-grid">
+    <div class="field"><label for="cName"><span data-i18n="f.name"></span> <span class="req">*</span></label><input id="cName" name="fullName" required maxlength="120" autocomplete="name"></div>
+    <div class="field"><label for="cEmail"><span data-i18n="f.email"></span> <span class="req">*</span></label><input id="cEmail" name="email" type="email" required maxlength="160" autocomplete="email"></div>
+    <div class="field"><label for="cPhone" data-i18n="f.phone"></label><input id="cPhone" name="phone" type="tel" data-phone maxlength="20" autocomplete="tel"></div>
+    <div class="field"><label for="cSubject"><span data-i18n="f.subject"></span> <span class="req">*</span></label><input id="cSubject" name="subject" required maxlength="200"></div>
+    <div class="field full"><label for="cMsg"><span data-i18n="f.message"></span> <span class="req">*</span></label><textarea id="cMsg" name="message" required minlength="10" maxlength="5000"></textarea></div>
+    <label class="checkbox full"><input type="checkbox" name="consent" required data-skip><span data-i18n="f.consent"></span></label>
+    <div class="full"><button class="btn btn-gold btn-block" type="submit" data-i18n="f.send"></button></div>
+  </div>
+</form>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

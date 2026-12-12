@@ -1,0 +1,13 @@
+target/
+uploads/
+.env
+*.log
+.idea/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+*.iml
+# accidental nested copy of the project and VS Code extension runtime files
+/advocate-pro/
+.github/modernize/

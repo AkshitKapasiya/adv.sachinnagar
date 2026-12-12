@@ -1,0 +1,67 @@
+/* ADVOCATE PRO — Privacy Policy and Terms (template text, English/Hindi). Have the firm review before publishing. */
+window.LEGAL = {
+  privacy: {
+    updated: "2026-12-01",
+    sections: [
+      [["1. Introduction", "1. परिचय"],
+       ["This Privacy Policy explains how Advocate Pro (“we”, “us”) collects, uses, stores and protects personal information when you use this website, book an appointment, submit an inquiry or use the client portal.\n\nWe process personal data in accordance with applicable Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 as and when its provisions apply.",
+        "यह गोपनीयता नीति बताती है कि जब आप इस वेबसाइट का उपयोग करते हैं, अपॉइंटमेंट बुक करते हैं, पूछताछ भेजते हैं या क्लाइंट पोर्टल का उपयोग करते हैं, तब एडवोकेट प्रो (“हम”) व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित करता है।\n\nहम लागू भारतीय कानून के अनुसार व्यक्तिगत डेटा संसाधित करते हैं, जिसमें सूचना प्रौद्योगिकी अधिनियम, 2000 और डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 (जैसे-जैसे इसके प्रावधान लागू हों) शामिल हैं।"]],
+      [["2. Information we collect", "2. हम कौन सी जानकारी एकत्र करते हैं"],
+       ["Information you provide: name, email, phone number, city, address, details of your legal matter, appointment preferences, messages and documents you upload to the client portal.\n\nAccount information: login email and a securely hashed password. We never store your password in readable form.\n\nTechnical information: basic server logs (such as IP address and browser type) needed to operate and secure the website.",
+        "आपके द्वारा दी गई जानकारी: नाम, ईमेल, फ़ोन नंबर, शहर, पता, आपके कानूनी मामले का विवरण, अपॉइंटमेंट संबंधी पसंद, संदेश और क्लाइंट पोर्टल में अपलोड किए गए दस्तावेज़।\n\nखाते की जानकारी: लॉगिन ईमेल और सुरक्षित रूप से हैश किया गया पासवर्ड। हम आपका पासवर्ड कभी पढ़ने योग्य रूप में संग्रहीत नहीं करते।\n\nतकनीकी जानकारी: वेबसाइट चलाने और सुरक्षित रखने के लिए आवश्यक बुनियादी सर्वर लॉग (जैसे आईपी पता और ब्राउज़र प्रकार)।"]],
+      [["3. How we use information", "3. हम जानकारी का उपयोग कैसे करते हैं"],
+       ["To respond to inquiries and messages, schedule consultations, provide legal services, keep you informed about your matters (hearing dates, documents, payments), maintain records required by law and the rules of professional conduct, and secure our systems.\n\nWe do not sell your personal information or use it for unrelated marketing.",
+        "पूछताछ और संदेशों का जवाब देने, परामर्श निर्धारित करने, कानूनी सेवाएँ प्रदान करने, आपको आपके मामलों (सुनवाई की तारीखें, दस्तावेज़, भुगतान) के बारे में सूचित रखने, कानून और व्यावसायिक आचरण के नियमों के तहत आवश्यक रिकॉर्ड रखने, और हमारी प्रणालियों को सुरक्षित रखने के लिए।\n\nहम आपकी व्यक्तिगत जानकारी नहीं बेचते और न ही असंबंधित विपणन के लिए उसका उपयोग करते हैं।"]],
+      [["4. Confidentiality and security", "4. गोपनीयता और सुरक्षा"],
+       ["Information relating to your matter is treated as confidential and is accessible only to authorised advocates and staff. The client portal uses encrypted authentication tokens, role-based access control and hashed passwords. Each client can access only their own records, and uploaded documents are stored outside the public website and served only after login.\n\nNo system is completely secure. Please keep your password confidential and log out on shared devices.",
+        "आपके मामले से संबंधित जानकारी गोपनीय मानी जाती है और केवल अधिकृत अधिवक्ता और कर्मचारी ही उसे देख सकते हैं। क्लाइंट पोर्टल एन्क्रिप्टेड प्रमाणीकरण टोकन, भूमिका-आधारित पहुँच नियंत्रण और हैश किए गए पासवर्ड का उपयोग करता है। हर मुवक्किल केवल अपने रिकॉर्ड देख सकता है, और अपलोड किए गए दस्तावेज़ सार्वजनिक वेबसाइट से बाहर संग्रहीत होते हैं तथा केवल लॉगिन के बाद उपलब्ध होते हैं।\n\nकोई भी प्रणाली पूरी तरह सुरक्षित नहीं होती। कृपया अपना पासवर्ड गोपनीय रखें और साझा उपकरणों पर लॉगआउट करें।"]],
+      [["5. Sharing of information", "5. जानकारी साझा करना"],
+       ["We share information only where necessary to provide legal services (for example, filings before courts or authorities), where required by law, or with service providers who host our systems under confidentiality obligations.",
+        "हम जानकारी केवल तभी साझा करते हैं जब कानूनी सेवाएँ प्रदान करने के लिए आवश्यक हो (उदाहरण के लिए, न्यायालयों या प्राधिकरणों में दाख़िला), जब कानून द्वारा अपेक्षित हो, या उन सेवा प्रदाताओं के साथ जो गोपनीयता दायित्वों के तहत हमारी प्रणालियाँ होस्ट करते हैं।"]],
+      [["6. Retention", "6. डेटा संग्रहण अवधि"],
+       ["We retain information for as long as needed for the purposes described above and to meet legal and professional record-keeping obligations.",
+        "हम जानकारी को ऊपर बताए गए उद्देश्यों के लिए और कानूनी व व्यावसायिक रिकॉर्ड-संबंधी दायित्वों को पूरा करने के लिए आवश्यक अवधि तक रखते हैं।"]],
+      [["7. Your rights", "7. आपके अधिकार"],
+       ["Subject to applicable law, you may request access to, correction of, or deletion of your personal information, and you may withdraw consent for optional processing. Clients can update profile details directly in the portal. To make a request, contact us using the details on the Contact page.",
+        "लागू कानून के अधीन, आप अपनी व्यक्तिगत जानकारी तक पहुँच, उसमें सुधार या उसे हटाने का अनुरोध कर सकते हैं, और वैकल्पिक प्रसंस्करण के लिए सहमति वापस ले सकते हैं। मुवक्किल पोर्टल में अपनी प्रोफ़ाइल सीधे अपडेट कर सकते हैं। अनुरोध के लिए संपर्क पृष्ठ पर दिए विवरण से हमसे संपर्क करें।"]],
+      [["8. Cookies and local storage", "8. कुकीज़ और लोकल स्टोरेज"],
+       ["This website does not use advertising or tracking cookies. Your browser’s local storage is used to remember your language preference, your acceptance of the disclaimer and, after login, your session token.",
+        "यह वेबसाइट विज्ञापन या ट्रैकिंग कुकीज़ का उपयोग नहीं करती। आपके ब्राउज़र का लोकल स्टोरेज आपकी भाषा की पसंद, अस्वीकरण की स्वीकृति और लॉगिन के बाद आपका सत्र टोकन याद रखने के लिए उपयोग होता है।"]],
+      [["9. Changes and contact", "9. बदलाव और संपर्क"],
+       ["We may update this policy from time to time; the date above shows the latest version. For questions about privacy, please contact us through the Contact page.",
+        "हम समय-समय पर इस नीति को अपडेट कर सकते हैं; ऊपर दी गई तारीख नवीनतम संस्करण दर्शाती है। गोपनीयता से जुड़े प्रश्नों के लिए कृपया संपर्क पृष्ठ के माध्यम से हमसे संपर्क करें।"]]
+    ]
+  },
+  terms: {
+    updated: "2026-12-01",
+    sections: [
+      [["1. Acceptance", "1. स्वीकृति"],
+       ["By accessing this website or the client portal you agree to these Terms and Conditions. If you do not agree, please do not use the website.",
+        "इस वेबसाइट या क्लाइंट पोर्टल का उपयोग करके आप इन नियमों एवं शर्तों से सहमत होते हैं। यदि आप सहमत नहीं हैं, तो कृपया वेबसाइट का उपयोग न करें।"]],
+      [["2. No solicitation and no legal advice", "2. कोई याचना नहीं और कोई कानूनी सलाह नहीं"],
+       ["In accordance with the rules of the Bar Council of India, this website is meant only to provide information to persons who seek it. It is not an advertisement or solicitation.\n\nContent on this website, including articles, is general information and is not legal advice. Do not act on it without consulting an advocate about your specific facts.",
+        "बार काउंसिल ऑफ़ इंडिया के नियमों के अनुसार, यह वेबसाइट केवल उन लोगों को जानकारी देने के लिए है जो इसे चाहते हैं। यह कोई विज्ञापन या याचना नहीं है।\n\nइस वेबसाइट की सामग्री, लेखों सहित, सामान्य जानकारी है और कानूनी सलाह नहीं है। अपने विशिष्ट तथ्यों पर अधिवक्ता से परामर्श किए बिना इस पर कार्य न करें।"]],
+      [["3. No advocate–client relationship", "3. कोई अधिवक्ता–मुवक्किल संबंध नहीं"],
+       ["Browsing this website, submitting a form, booking an appointment or creating a portal account does not by itself create an advocate–client relationship. That relationship begins only when we expressly agree to act for you and the terms of engagement are settled.",
+        "इस वेबसाइट को देखने, फ़ॉर्म जमा करने, अपॉइंटमेंट बुक करने या पोर्टल खाता बनाने से अपने आप अधिवक्ता–मुवक्किल संबंध नहीं बनता। यह संबंध तभी शुरू होता है जब हम आपके लिए कार्य करने पर स्पष्ट रूप से सहमत हों और नियुक्ति की शर्तें तय हो जाएँ।"]],
+      [["4. Client portal accounts", "4. क्लाइंट पोर्टल खाते"],
+       ["You are responsible for keeping your login details confidential and for activity under your account. Provide accurate information and inform us promptly of any unauthorised use. We may suspend accounts that are misused.",
+        "अपने लॉगिन विवरण गोपनीय रखना और अपने खाते से हुई गतिविधि की ज़िम्मेदारी आपकी है। सटीक जानकारी दें और किसी भी अनधिकृत उपयोग की सूचना तुरंत हमें दें। दुरुपयोग होने पर हम खाते निलंबित कर सकते हैं।"]],
+      [["5. Appointments and fees", "5. अपॉइंटमेंट और शुल्क"],
+       ["Appointment requests are subject to confirmation. Professional fees are agreed separately in writing. Payment records shown in the portal are for information; in case of any difference, the written engagement terms and receipts prevail.",
+        "अपॉइंटमेंट अनुरोध पुष्टि के अधीन हैं। व्यावसायिक शुल्क अलग से लिखित में तय किया जाता है। पोर्टल में दिखाए गए भुगतान रिकॉर्ड जानकारी के लिए हैं; किसी अंतर की स्थिति में लिखित नियुक्ति शर्तें और रसीदें मान्य होंगी।"]],
+      [["6. Acceptable use", "6. स्वीकार्य उपयोग"],
+       ["You must not misuse the website, attempt to gain unauthorised access, upload malicious files, or submit false, unlawful or abusive content.",
+        "आपको वेबसाइट का दुरुपयोग नहीं करना चाहिए, अनधिकृत पहुँच का प्रयास नहीं करना चाहिए, हानिकारक फ़ाइलें अपलोड नहीं करनी चाहिए, या झूठी, ग़ैरक़ानूनी अथवा अपमानजनक सामग्री नहीं भेजनी चाहिए।"]],
+      [["7. Intellectual property", "7. बौद्धिक संपदा"],
+       ["Website text and design belong to Advocate Pro unless stated otherwise. Photographs and video are used under the licences of their respective sources (see Photo & video credits).",
+        "जब तक अन्यथा न बताया गया हो, वेबसाइट का पाठ और डिज़ाइन एडवोकेट प्रो का है। फ़ोटो और वीडियो उनके संबंधित स्रोतों के लाइसेंस के तहत उपयोग किए गए हैं (फ़ोटो व वीडियो श्रेय देखें)।"]],
+      [["8. Limitation of liability", "8. दायित्व की सीमा"],
+       ["We make reasonable efforts to keep information accurate and the website available, but we do not guarantee that it is complete, current or uninterrupted. To the extent permitted by law, we are not liable for loss arising from reliance on general website content.",
+        "हम जानकारी को सटीक और वेबसाइट को उपलब्ध रखने का उचित प्रयास करते हैं, परंतु इसकी पूर्णता, अद्यतनता या निर्बाध उपलब्धता की गारंटी नहीं देते। कानून द्वारा अनुमत सीमा तक, सामान्य वेबसाइट सामग्री पर भरोसा करने से हुई हानि के लिए हम उत्तरदायी नहीं हैं।"]],
+      [["9. Governing law", "9. शासी कानून"],
+       ["These terms are governed by the laws of India. Courts at the place of the firm’s principal office shall have jurisdiction.",
+        "ये शर्तें भारत के कानूनों द्वारा शासित हैं। फ़र्म के मुख्य कार्यालय के स्थान के न्यायालयों को क्षेत्राधिकार होगा।"]]
+    ]
+  }
+};

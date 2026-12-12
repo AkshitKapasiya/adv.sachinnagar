@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Article | Advocate Pro</title>
+<meta name="description" content="Legal article from the Advocate Pro blog.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="blogDetail" data-title-key="">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-banner">
+  <div class="banner-bg" data-parallax="0.25" style="background-image:url('assets/img/books-3.jpg')"></div>
+  <div class="container article-wrap">
+    <span class="eyebrow" data-i18n="blog.eyebrow"></span>
+    <h1 id="artTitle" data-i18n="common.loading"></h1>
+    <ol class="breadcrumb"><li><a href="index.html" data-i18n="common.home"></a></li><li><a href="blog.html" data-i18n="nav.blog"></a></li><li aria-current="page" id="artCrumb"></li></ol>
+    <div class="article-meta" id="artMeta"></div>
+  </div>
+</section>
+<section class="section" style="padding-top:40px"><div class="container"><article class="article-wrap" id="article"><div class="skeleton"></div></article></div></section>
+<section class="section bg-navy"><div class="container">
+  <div class="heading-block center"><h2 class="section-title" data-i18n="blog.related"></h2><div class="gold-rule"></div></div>
+  <div class="grid grid-3" id="relatedGrid"></div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

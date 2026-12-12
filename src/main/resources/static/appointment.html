@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Appointment | Advocate Pro</title>
+<meta name="description" content="Book a confidential legal consultation in person, by phone or video.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="appointment" data-title-key="appt.title">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-banner">
+  <div class="banner-bg" data-parallax="0.25" style="background-image:url('assets/img/consult-1.jpg')"></div>
+  <div class="container">
+    <span class="eyebrow" data-i18n="brand.tag"></span>
+    <h1 data-i18n="appt.title"></h1>
+    <ol class="breadcrumb"><li><a href="index.html" data-i18n="common.home"></a></li><li aria-current="page" data-i18n="appt.title"></li></ol>
+  </div>
+</section>
+<section class="section"><div class="container detail-layout">
+  <form class="form-card" id="apptForm" data-reveal="up">
+    <h2 data-i18n="appt.formTitle"></h2>
+    <p class="muted" data-i18n="appt.lead"></p>
+    <div class="form-alert" aria-live="polite"></div>
+    <div class="form-grid">
+      <div class="field"><label for="aName"><span data-i18n="f.name"></span> <span class="req">*</span></label><input id="aName" name="fullName" required maxlength="120" autocomplete="name"></div>
+      <div class="field"><label for="aEmail"><span data-i18n="f.email"></span> <span class="req">*</span></label><input id="aEmail" name="email" type="email" required maxlength="160" autocomplete="email"></div>
+      <div class="field"><label for="aPhone"><span data-i18n="f.phone"></span> <span class="req">*</span></label><input id="aPhone" name="phone" type="tel" required data-phone maxlength="20" autocomplete="tel"></div>
+      <div class="field"><label for="aArea" data-i18n="f.area"></label><select id="aArea" name="practiceArea"></select></div>
+      <div class="field"><label for="aDate"><span data-i18n="f.date"></span> <span class="req">*</span></label><input id="aDate" name="preferredDate" type="date" required data-future></div>
+      <div class="field"><label for="aTime" data-i18n="f.time"></label><select id="aTime" name="preferredTime"></select></div>
+      <div class="field full"><label for="aAdv" data-i18n="f.advocate"></label><select id="aAdv" name="advocateId" data-number></select></div>
+      <div class="field full"><span class="label" style="font-size:.88rem" data-i18n="f.mode"></span>
+        <div class="radio-group" role="radiogroup">
+          <label class="radio-pill"><input type="radio" name="mode" value="IN_PERSON" checked><span data-i18n="f.inPerson"></span></label>
+          <label class="radio-pill"><input type="radio" name="mode" value="VIDEO"><span data-i18n="f.video"></span></label>
+          <label class="radio-pill"><input type="radio" name="mode" value="PHONE"><span data-i18n="f.phoneCall"></span></label>
+        </div></div>
+      <div class="field full"><label for="aMsg" data-i18n="f.brief"></label><textarea id="aMsg" name="message" maxlength="2000"></textarea></div>
+      <label class="checkbox full"><input type="checkbox" name="consent" required data-skip><span data-i18n="f.consent"></span></label>
+      <div class="full"><button class="btn btn-gold btn-block" type="submit" data-i18n="appt.submit"></button></div>
+    </div>
+  </form>
+  <aside class="sidebar">
+    <div class="side-card"><h3 data-i18n="appt.sideTitle"></h3><ul class="check-list" style="margin:0"><li data-i18n="appt.s1"></li><li data-i18n="appt.s2"></li><li data-i18n="appt.s3"></li><li data-i18n="appt.s4"></li></ul></div>
+    <div class="side-card">
+<ul class="info-list">
+  <li><div class="icon-badge"><i data-icon="pin" style="display:contents"></i></div><div><strong data-i18n="loc.address"></strong><span data-setting="address"></span></div></li>
+  <li><div class="icon-badge"><i data-icon="phone" style="display:contents"></i></div><div><strong data-i18n="loc.phone"></strong><a data-setting="phone" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="mail" style="display:contents"></i></div><div><strong data-i18n="loc.email"></strong><a data-setting="email" href="#"></a></div></li>
+  <li><div class="icon-badge"><i data-icon="clock" style="display:contents"></i></div><div><strong data-i18n="loc.hours"></strong><span data-setting="hours"></span></div></li>
+</ul></div>
+  </aside>
+</div></section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

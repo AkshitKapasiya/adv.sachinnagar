@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Advocate Pro</title>
+<meta name="description" content="Log in to the Advocate Pro client portal or admin dashboard.">
+<meta name="theme-color" content="#081227">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/pages.js" defer></script>
+</head>
+<body data-page="login" data-title-key="nav.login">
+<div id="site-header"></div>
+<main id="main">
+<div class="auth-wrap"><div class="auth-side"><img src="assets/img/courtroom-2.jpg" alt="" width="1600" height="1067"><div data-reveal="up"><span class="eyebrow" data-i18n="brand.tag"></span><h2 class="section-title" data-i18n="login.sideT"></h2><p class="muted" data-i18n="login.sideD"></p></div></div>
+<div class="auth-main">
+  <form class="form-card" id="loginForm" data-reveal="up">
+    <h1 style="font-size:2rem" data-i18n="login.title"></h1>
+    <p class="muted" data-i18n="login.lead"></p>
+    <div class="form-alert" aria-live="polite"></div>
+    <div class="form-grid" style="grid-template-columns:1fr">
+      <div class="field"><label for="lEmail" data-i18n="f.email"></label><input id="lEmail" name="email" type="email" required autocomplete="username"></div>
+      <div class="field"><label for="lPw" data-i18n="f.password"></label><div class="pw-wrap"><input id="lPw" name="password" type="password" required autocomplete="current-password"><button type="button" class="pw-toggle"></button></div></div>
+      <button class="btn btn-gold btn-block" type="submit" data-i18n="login.submit"></button>
+    </div>
+    <p class="form-note"><span data-i18n="login.noAccount"></span> <a href="register.html" data-i18n="login.create"></a></p>
+  </form>
+</div></div>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

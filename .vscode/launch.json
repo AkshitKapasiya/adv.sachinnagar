@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Advocate Pro (MySQL)",
+      "request": "launch",
+      "mainClass": "com.advocatepro.AdvocateProApplication",
+      "projectName": "advocate-pro",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Advocate Pro (no MySQL - H2 demo)",
+      "request": "launch",
+      "mainClass": "com.advocatepro.AdvocateProApplication",
+      "projectName": "advocate-pro",
+      "envFile": "${workspaceFolder}/.env",
+      "args": "--spring.profiles.active=h2"
+    }
+  ]
+}

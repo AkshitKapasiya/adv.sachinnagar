@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Advocate Pro (MySQL)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File ./run.ps1",
+      "group": { "kind": "build", "isDefault": true },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Advocate Pro (H2 demo, no MySQL)",
+      "type": "shell",
+      "command": "./mvnw.cmd spring-boot:run \"-Dspring-boot.run.profiles=h2\"",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Smoke test (server must be running)",
+      "type": "shell",
+      "command": "node tools/smoke-test.js",
+      "problemMatcher": []
+    }
+  ]
+}
